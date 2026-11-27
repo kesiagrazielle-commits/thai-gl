@@ -1,0 +1,6 @@
+THAI GL UNIVERSE — instalação
+1. Crie um repositório público no GitHub (ex.: thai-gl).
+2. Extraia o ZIP e envie todos os arquivos desta pasta para a raiz do repositório.
+3. Em Settings > Pages, escolha Deploy from a branch, main e / (root), e salve.
+4. Abra o endereço HTTPS publicado no Chrome do celular. Menu ⋮ > Adicionar à tela inicial / Instalar aplicativo (quando oferecido).
+A base textual fica disponível offline após o cache inicial. Fotos e capas são links externos de pesquisa, não imagens incorporadas. Favoritos e status são locais ao navegador, sem sincronização. A base anterior não foi auditada. Para atualizar os dados, substitua data.js e altere a versão CACHE em sw.js.
